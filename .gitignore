@@ -1,0 +1,17 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary & scratch directories
+tmp/
+temp/
+scratch/
+*.log
+*.tmp
+
+# Editor & environment
+.vscode/
+.idea/
+.env
+node_modules/
