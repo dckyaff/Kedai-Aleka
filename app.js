@@ -1,5 +1,6 @@
 /**
  * Kedai Aleka — Interactive Menu Board, Photo Modal, Scroll-Reveal & Logo Handoff
+ * Crafted & Developed by M Dicky Affandi — https://dickyaffandi.my.id/
  */
 
 const WA_BASE_URL = 'https://wa.me/628115523119';
@@ -774,4 +775,6 @@ document.addEventListener('DOMContentLoaded', () => {
   if (window.lucide && typeof window.lucide.createIcons === 'function') {
     window.lucide.createIcons();
   }
+
+  console.info('Kedai Aleka — Crafted by M Dicky Affandi (https://dickyaffandi.my.id/)');
 });

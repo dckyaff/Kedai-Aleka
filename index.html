@@ -1,10 +1,15 @@
 <!DOCTYPE html>
-<html lang="id" class="scroll-smooth">
+<!--
+  Kedai Aleka — Official Website (https://kedaialeka.my.id/)
+  Crafted & Developed by M Dicky Affandi — https://dickyaffandi.my.id/
+-->
+<html lang="id" data-crafted-by="M Dicky Affandi" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kedai Aleka — Kopi Hangat, Camilan Nikmat &amp; Ruang Singgah di Muara Badak</title>
   <meta name="description" content="Kedai Aleka di Batu-Batu, Muara Badak: kedai kopi dan tempat makan hangat untuk ngopi santai, nugas, atau berbagi camilan dengan harga bersahabat setiap hari." />
+  <meta name="author" content="M Dicky Affandi" />
   <link rel="canonical" href="https://kedaialeka.my.id/" />
 
   <!-- Open Graph & Social Meta Tags -->
@@ -33,6 +38,39 @@
 
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+
+  <!-- Structured Data (Schema.org CafeOrCoffeeShop) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Kedai Aleka",
+    "url": "https://kedaialeka.my.id/",
+    "logo": "https://kedaialeka.my.id/assets/logo-kedai-aleka.png",
+    "image": "https://kedaialeka.my.id/assets/menu/kopi-susu-gula-aren.webp",
+    "description": "Kedai kopi dan tempat makan hangat di Batu-Batu, Muara Badak dengan racikan kopi susu gula aren, minuman segar, camilan berbagi, dan makanan rumahan.",
+    "telephone": "+628115523119",
+    "priceRange": "Rp4.000 - Rp30.000",
+    "servesCuisine": ["Kopi", "Minuman Non-Kopi", "Camilan", "Masakan Indonesia"],
+    "openingHours": "Mo-Su 08:00-22:00",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Batu-Batu",
+      "addressLocality": "Kec. Muara Badak, Kabupaten Kutai Kartanegara",
+      "addressRegion": "Kalimantan Timur",
+      "postalCode": "75382",
+      "addressCountry": "ID"
+    },
+    "sameAs": [
+      "https://www.instagram.com/kedai.aleka"
+    ],
+    "creator": {
+      "@type": "Person",
+      "name": "M Dicky Affandi",
+      "url": "https://dickyaffandi.my.id/"
+    }
+  }
+  </script>
 
   <style>
     :root {
@@ -957,8 +995,20 @@
         </nav>
       </div>
 
-      <div class="mt-10 flex flex-col justify-between gap-4 border-t border-cream/15 pt-6 text-xs text-cream/70 sm:flex-row sm:items-center">
-        <p>&copy; <span id="year-now">2026</span> Kedai Aleka. Buka setiap hari (Senin – Minggu), 08.00 – 22.00 WITA.</p>
+      <div class="mt-10 flex flex-col justify-between gap-4 border-t border-cream/15 pt-6 text-xs text-[#F7F3E8]/70 lg:flex-row lg:items-center">
+        <div class="flex flex-col gap-1.5 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-2.5 sm:gap-y-1">
+          <p>&copy; <span id="year-now">2026</span> Kedai Aleka. Buka setiap hari (Senin – Minggu), 08.00 – 22.00 WITA.</p>
+          <span class="hidden text-[#F7F3E8]/35 sm:inline" aria-hidden="true">&bull;</span>
+          <p>
+            Website oleh
+            <a
+              href="https://dickyaffandi.my.id/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-[#F7F3E8]/70 underline decoration-[#F7F3E8]/25 underline-offset-4 transition-colors duration-150 hover:text-[#C88A4B] hover:decoration-[#C88A4B]"
+            >M Dicky Affandi</a>
+          </p>
+        </div>
         <div class="flex items-center gap-5">
           <a href="https://www.instagram.com/kedai.aleka" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-cream/85 hover:text-caramel transition-colors duration-150">
             <i data-lucide="instagram" class="h-4 w-4 stroke-[1.5]"></i>
