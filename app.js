@@ -9,16 +9,16 @@ const MENU_CATEGORIES = [
     title: 'KOPI',
     note: '*Untuk beans Americano menyesuaikan request',
     items: [
-      { name: 'Americano', price: 'Rp10.000' },
+      { name: 'Americano', price: 'Rp10.000', photo: './assets/menu/americano-ice.webp' },
       { name: 'Kopi Gula Aren', price: 'Rp12.000' },
-      { name: 'Kopi Aleka', price: 'Rp15.000', badge: 'Andalan' },
-      { name: 'Avocado Kopi', price: 'Rp20.000' },
-      { name: 'Kopi Susu Gula Aren', price: 'Rp15.000', badge: 'Favorit' },
+      { name: 'Kopi Aleka', price: 'Rp15.000', badge: 'Andalan', photo: './assets/menu/kopsuren-busesalt.webp' },
+      { name: 'Avocado Kopi', price: 'Rp20.000', photo: './assets/menu/varian-americano.webp' },
+      { name: 'Kopi Susu Gula Aren', price: 'Rp15.000', badge: 'Favorit', photo: './assets/menu/kopi-susu-gula-aren.webp' },
       { name: 'Kopi Susu Pandan', price: 'Rp15.000' },
       { name: 'Butterscotch Latte', price: 'Rp15.000' },
-      { name: 'Butterscotch Sea Salt', price: 'Rp20.000', badge: 'Andalan' },
-      { name: 'Orange Americano', price: 'Rp15.000' },
-      { name: 'Lemon Americano', price: 'Rp15.000' },
+      { name: 'Butterscotch Sea Salt', price: 'Rp20.000', badge: 'Andalan', photo: './assets/menu/butterscotch-sea-salt.webp' },
+      { name: 'Orange Americano', price: 'Rp15.000', photo: './assets/menu/varian-americano.webp' },
+      { name: 'Lemon Americano', price: 'Rp15.000', photo: './assets/menu/varian-americano.webp' },
     ],
   },
   {
@@ -31,10 +31,10 @@ const MENU_CATEGORIES = [
       { name: 'Lemon Tea', price: 'Rp10.000' },
       { name: 'Es Jeruk', price: 'Rp10.000' },
       { name: 'Es Lemon', price: 'Rp10.000' },
-      { name: 'Matcha', price: 'Rp20.000' },
+      { name: 'Matcha', price: 'Rp20.000', photo: './assets/menu/matcha.webp' },
       { name: 'Matcha Sea Salt', price: 'Rp25.000' },
       { name: 'Milo Cream', price: 'Rp20.000' },
-      { name: 'Chocolate', price: 'Rp25.000' },
+      { name: 'Chocolate', price: 'Rp25.000', photo: './assets/menu/chocomilk.webp' },
     ],
   },
   {
@@ -42,11 +42,11 @@ const MENU_CATEGORIES = [
     label: 'Milk Series',
     title: 'MILK SERIES',
     items: [
-      { name: 'Red Velvet', price: 'Rp20.000' },
+      { name: 'Red Velvet', price: 'Rp20.000', photo: './assets/menu/red-velvet.webp' },
       { name: 'Butterscotch Milk', price: 'Rp20.000' },
       { name: 'Orange Milk', price: 'Rp20.000' },
       { name: 'Lemon Milk', price: 'Rp20.000' },
-      { name: 'Taro Milk', price: 'Rp20.000', badge: 'Favorit' },
+      { name: 'Taro Milk', price: 'Rp20.000', badge: 'Favorit', photo: './assets/menu/taro-milk.webp' },
     ],
   },
   {
@@ -54,15 +54,15 @@ const MENU_CATEGORIES = [
     label: 'Makanan Ringan',
     title: 'MAKANAN RINGAN',
     items: [
-      { name: 'Martabak Mini (1 pcs)', price: 'Rp4.000' },
-      { name: 'Martabak Mini (1 porsi isi 5)', price: 'Rp20.000' },
+      { name: 'Martabak Mini (1 pcs)', price: 'Rp4.000', photo: './assets/menu/martabak-mini.webp' },
+      { name: 'Martabak Mini (1 porsi isi 5)', price: 'Rp20.000', photo: './assets/menu/martabak-mini.webp' },
       { name: 'Roti Bakar', price: 'Rp15.000' },
-      { name: 'Pisang Keju', price: 'Rp15.000' },
-      { name: 'Tempe Mendoan', price: 'Rp15.000' },
+      { name: 'Pisang Keju', price: 'Rp15.000', photo: './assets/menu/pisang-keju.webp' },
+      { name: 'Tempe Mendoan', price: 'Rp15.000', photo: './assets/menu/tempe-mendoan-martabak-mini.webp' },
       { name: 'Kentang', price: 'Rp15.000' },
       { name: 'Nugget', price: 'Rp15.000' },
       { name: 'Sosis', price: 'Rp15.000' },
-      { name: 'Otak Otak', price: 'Rp15.000' },
+      { name: 'Otak Otak', price: 'Rp15.000', photo: './assets/menu/otak2-mie-goreng.webp' },
       { name: 'Mix Plater (kentang, nugget, sosis, otak-otak)', price: 'Rp30.000', badge: 'Andalan' },
     ],
   },
@@ -73,7 +73,7 @@ const MENU_CATEGORIES = [
     items: [
       { name: 'Ayam Geprek + Nasi', price: 'Rp15.000' },
       { name: 'Ayam Lalapan + Nasi', price: 'Rp20.000' },
-      { name: 'Mie Goreng', price: 'Rp10.000' },
+      { name: 'Mie Goreng', price: 'Rp10.000', photo: './assets/menu/otak2-mie-goreng.webp' },
       { name: 'Mie Goreng + Telur', price: 'Rp15.000' },
     ],
   },
@@ -82,7 +82,7 @@ const MENU_CATEGORIES = [
     label: 'Add-On',
     title: 'ADD-ON',
     items: [
-      { name: 'Espresso', price: 'Rp5.000' },
+      { name: 'Espresso', price: 'Rp5.000', photo: './assets/menu/hot-americano.webp' },
       { name: 'Sugar', price: 'Rp5.000' },
       { name: 'Caramel syrup', price: 'Rp5.000' },
       { name: 'Crumble', price: 'Rp5.000' },
@@ -143,14 +143,77 @@ function renderTabs() {
   });
 }
 
+function openPhotoModal(item) {
+  const modal = document.getElementById('photo-modal');
+  const img = document.getElementById('photo-modal-img');
+  const title = document.getElementById('photo-modal-title');
+  const price = document.getElementById('photo-modal-price');
+  if (!modal || !img || !title || !price || !item.photo) return;
+
+  img.src = item.photo;
+  img.alt = `Foto ${item.name} — Kedai Aleka`;
+  title.textContent = item.name;
+  price.textContent = item.price;
+
+  modal.classList.remove('hidden');
+  modal.classList.add('flex');
+  document.body.classList.add('overflow-hidden');
+}
+
+function closePhotoModal() {
+  const modal = document.getElementById('photo-modal');
+  if (!modal) return;
+  modal.classList.add('hidden');
+  modal.classList.remove('flex');
+  document.body.classList.remove('overflow-hidden');
+}
+
+function initPhotoModal() {
+  const modal = document.getElementById('photo-modal');
+  const closeBtn = document.getElementById('photo-modal-close');
+  if (!modal) return;
+
+  if (closeBtn) {
+    closeBtn.addEventListener('click', closePhotoModal);
+  }
+  modal.addEventListener('click', (event) => {
+    if (event.target === modal) closePhotoModal();
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && !modal.classList.contains('hidden')) {
+      closePhotoModal();
+    }
+  });
+}
+
 function createMenuRow(item) {
   const li = document.createElement('li');
-  li.className = 'flex items-baseline justify-between py-2.5 text-sm sm:text-[15px]';
+  li.className = 'flex items-center justify-between py-2.5 text-sm sm:text-[15px]';
 
-  const leftWrap = document.createElement('span');
-  leftWrap.className = 'min-w-0 pr-1 font-medium text-navy leading-snug';
+  const leftWrap = document.createElement('div');
+  leftWrap.className = 'flex min-w-0 items-center gap-3 pr-2';
+
+  if (item.photo) {
+    const thumbBtn = document.createElement('button');
+    thumbBtn.type = 'button';
+    thumbBtn.setAttribute('aria-label', `Lihat foto ${item.name}`);
+    thumbBtn.className =
+      'group relative h-11 w-11 shrink-0 overflow-hidden rounded-xl border border-navy/15 bg-ivory focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2 focus-visible:ring-offset-paper';
+
+    const thumbImg = document.createElement('img');
+    thumbImg.src = item.photo;
+    thumbImg.alt = item.name;
+    thumbImg.loading = 'lazy';
+    thumbImg.className =
+      'aspect-square h-full w-full object-cover transition-transform duration-150 ease-aleka group-hover:scale-105';
+
+    thumbBtn.appendChild(thumbImg);
+    thumbBtn.addEventListener('click', () => openPhotoModal(item));
+    leftWrap.appendChild(thumbBtn);
+  }
 
   const nameSpan = document.createElement('span');
+  nameSpan.className = 'min-w-0 font-medium leading-snug text-navy';
   nameSpan.textContent = item.name;
   leftWrap.appendChild(nameSpan);
 
@@ -320,6 +383,7 @@ document.addEventListener('DOMContentLoaded', () => {
   renderTabs();
   renderMenuBoard();
   initMobileMenu();
+  initPhotoModal();
   initHeroLogoScrollHandoff();
 
   if (window.lucide && typeof window.lucide.createIcons === 'function') {

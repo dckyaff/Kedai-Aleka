@@ -5,6 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kedai Aleka — Kopi Hangat, Camilan Nikmat &amp; Ruang Singgah Lokal</title>
   <meta name="description" content="Kedai Aleka di Batu-Batu, Muara Badak: kedai kopi dan makan harian dengan racikan kopi susu gula aren, minuman segar, camilan berbagi, dan makanan berat dengan harga bersahabat." />
+  <link rel="canonical" href="https://kedaialeka.my.id/" />
+
+  <!-- Open Graph & Social Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="Kedai Aleka" />
+  <meta property="og:title" content="Kedai Aleka — Kopi Hangat, Camilan Nikmat &amp; Ruang Singgah Lokal" />
+  <meta property="og:description" content="Dari racikan Kopi Susu Gula Aren hingga teman makan siang yang mengenyangkan—hadir di Batu-Batu, Muara Badak setiap hari pukul 08.00 – 22.00 WITA." />
+  <meta property="og:url" content="https://kedaialeka.my.id/" />
+  <meta property="og:image" content="https://kedaialeka.my.id/assets/menu/kopi-susu-gula-aren.webp" />
+  <meta property="og:image:alt" content="Segelas Kopi Susu Gula Aren khas Kedai Aleka di Batu-Batu, Muara Badak" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kedai Aleka — Kopi Hangat, Camilan Nikmat &amp; Ruang Singgah Lokal" />
+  <meta name="twitter:description" content="Kopi hangat, minuman segar, camilan berbagi, dan makanan rumahan di Batu-Batu, Muara Badak." />
+  <meta name="twitter:image" content="https://kedaialeka.my.id/assets/menu/kopi-susu-gula-aren.webp" />
+
   <link rel="icon" type="image/png" href="./assets/logo-kedai-aleka.png" />
 
   <!-- Google Fonts: Fraunces (Display Serif) & Plus Jakarta Sans (Body & Menu) -->
@@ -12,42 +28,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            cream: '#F7F3E8',
-            ivory: '#FAF7F0',
-            paper: '#FFFDF8',
-            navy: {
-              DEFAULT: '#0A2245',
-              soft: '#2F4361',
-              muted: '#566680',
-            },
-            caramel: {
-              DEFAULT: '#C88A4B',
-              ink: '#9A6329',
-              soft: '#F2E5D2',
-            },
-          },
-          fontFamily: {
-            display: ['Fraunces', 'Georgia', 'serif'],
-            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
-          },
-          boxShadow: {
-            card: '0 1px 2px rgba(10, 34, 69, 0.05), 0 8px 24px rgba(10, 34, 69, 0.04)',
-            soft: '0 2px 8px rgba(10, 34, 69, 0.06)',
-          },
-          transitionTimingFunction: {
-            aleka: 'cubic-bezier(0.22, 1, 0.36, 1)',
-          },
-        },
-      },
-    };
-  </script>
+  <!-- Compiled Tailwind CSS (Production) -->
+  <link rel="stylesheet" href="./assets/styles.css" />
 
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
@@ -363,8 +345,8 @@
             <article class="flex flex-col overflow-hidden rounded-2xl border border-navy/15 bg-paper p-3 shadow-card">
               <div class="relative aspect-[4/5] overflow-hidden rounded-xl bg-ivory">
                 <img
-                  src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=800&q=80"
-                  alt="Segelas es Kopi Susu Gula Aren di atas meja kayu Kedai Aleka"
+                  src="./assets/menu/kopi-susu-gula-aren.webp"
+                  alt="Segelas es Kopi Susu Gula Aren di meja bar Kedai Aleka"
                   class="h-full w-full object-cover"
                   loading="eager"
                 />
@@ -396,8 +378,8 @@
             <article class="flex flex-col overflow-hidden rounded-2xl border border-navy/15 bg-paper p-3 shadow-card sm:translate-y-6">
               <div class="relative aspect-[4/5] overflow-hidden rounded-xl bg-ivory">
                 <img
-                  src="https://images.unsplash.com/photo-1680824131171-d4f39f51bf4b?auto=format&fit=crop&w=800&q=80"
-                  alt="Segelas Taro Milk creamy dingin di meja Kedai Aleka"
+                  src="./assets/menu/taro-milk.webp"
+                  alt="Segelas Taro Milk creamy dingin di meja kayu Kedai Aleka"
                   class="h-full w-full object-cover"
                   loading="eager"
                 />
@@ -456,8 +438,8 @@
           <article class="group flex flex-col overflow-hidden rounded-2xl border border-navy/12 bg-paper p-3 shadow-card transition-colors duration-150 ease-aleka hover:border-caramel">
             <div class="relative aspect-[4/3] overflow-hidden rounded-xl bg-cream">
               <img
-                src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=80"
-                alt="Kopi Aleka signature dingin"
+                src="./assets/menu/kopsuren-busesalt.webp"
+                alt="Racikan kopi signature Kedai Aleka di meja bar"
                 class="h-full w-full object-cover transition-transform duration-300 ease-aleka group-hover:scale-[1.03]"
                 loading="lazy"
               />
@@ -482,8 +464,8 @@
           <article class="group flex flex-col overflow-hidden rounded-2xl border border-navy/12 bg-paper p-3 shadow-card transition-colors duration-150 ease-aleka hover:border-caramel">
             <div class="relative aspect-[4/3] overflow-hidden rounded-xl bg-cream">
               <img
-                src="https://images.unsplash.com/photo-1662047102608-a6f2e492411f?auto=format&fit=crop&w=800&q=80"
-                alt="Butterscotch Sea Salt dengan krim lembut"
+                src="./assets/menu/butterscotch-sea-salt.webp"
+                alt="Butterscotch Sea Salt dengan krim lembut dan taburan crumble"
                 class="h-full w-full object-cover transition-transform duration-300 ease-aleka group-hover:scale-[1.03]"
                 loading="lazy"
               />
@@ -508,8 +490,8 @@
           <article class="group flex flex-col overflow-hidden rounded-2xl border border-navy/12 bg-paper p-3 shadow-card transition-colors duration-150 ease-aleka hover:border-caramel">
             <div class="relative aspect-[4/3] overflow-hidden rounded-xl bg-cream">
               <img
-                src="https://images.unsplash.com/photo-1680824131171-d4f39f51bf4b?auto=format&fit=crop&w=800&q=80"
-                alt="Taro Milk dingin dengan rasa talas lembut"
+                src="./assets/menu/taro-milk.webp"
+                alt="Taro Milk dingin dengan rasa talas lembut khas Kedai Aleka"
                 class="h-full w-full object-cover transition-transform duration-300 ease-aleka group-hover:scale-[1.03]"
                 loading="lazy"
               />
@@ -534,8 +516,8 @@
           <article class="group flex flex-col overflow-hidden rounded-2xl border border-navy/12 bg-paper p-3 shadow-card transition-colors duration-150 ease-aleka hover:border-caramel">
             <div class="relative aspect-[4/3] overflow-hidden rounded-xl bg-cream">
               <img
-                src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=800&q=80"
-                alt="Mix Platter camilan goreng hangat untuk berbagi"
+                src="./assets/menu/otak2-mie-goreng.webp"
+                alt="Sajian camilan hangat dan mie goreng khas Kedai Aleka"
                 class="h-full w-full object-cover transition-transform duration-300 ease-aleka group-hover:scale-[1.03]"
                 loading="lazy"
               />
@@ -605,20 +587,20 @@
     <section id="suasana" class="border-y border-navy/10 bg-ivory py-16 sm:py-24">
       <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div class="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
-          <!-- Left: Cozy Cafe Photograph -->
+          <!-- Left: Real Kedai Aleka Table & Facilities Photograph -->
           <div class="lg:col-span-6">
-            <div class="overflow-hidden rounded-2xl border border-navy/15 bg-paper p-3 shadow-card">
-              <div class="aspect-[4/3] overflow-hidden rounded-xl bg-cream">
+            <div class="mx-auto max-w-md overflow-hidden rounded-2xl border border-navy/15 bg-paper p-3 shadow-card lg:max-w-none">
+              <div class="aspect-[4/5] max-h-[480px] overflow-hidden rounded-xl bg-cream">
                 <img
-                  src="https://images.unsplash.com/photo-1556742400-b5b7c5121f99?auto=format&fit=crop&w=1000&q=80"
-                  alt="Suasana meja kayu hangat dan sudut duduk nyaman di kedai kopi lokal"
+                  src="./assets/menu/tempe-mendoan-martabak-mini.webp"
+                  alt="Meja kayu hangat Kedai Aleka dengan stopkontak di dinding, daftar menu, dan sajian camilan"
                   class="h-full w-full object-cover"
                   loading="lazy"
                 />
               </div>
               <div class="flex flex-wrap items-center justify-between gap-2 px-2 pt-3 pb-1 text-xs font-medium text-navy-muted">
                 <span>Satu kedai, satu suasana akrab</span>
-                <span>Area indoor ber-AC &amp; teras santai</span>
+                <span>Area indoor &amp; banyak stopkontak</span>
               </div>
             </div>
           </div>
@@ -886,6 +868,33 @@
       </div>
     </div>
   </footer>
+
+  <!-- Menu Photo Preview Modal -->
+  <div
+    id="photo-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="photo-modal-title"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-navy/70 p-4 backdrop-blur-xs"
+  >
+    <div class="relative w-full max-w-sm overflow-hidden rounded-2xl border border-navy/15 bg-paper p-3 shadow-card">
+      <button
+        id="photo-modal-close"
+        type="button"
+        aria-label="Tutup pratinjau foto"
+        class="absolute top-5 right-5 z-10 inline-flex h-9 w-9 items-center justify-center rounded-lg border border-navy/15 bg-cream/95 text-navy transition-colors duration-150 hover:bg-caramel hover:text-navy"
+      >
+        <i data-lucide="x" class="h-4 w-4 stroke-[1.5]"></i>
+      </button>
+      <div class="aspect-[4/5] overflow-hidden rounded-xl bg-ivory">
+        <img id="photo-modal-img" alt="" class="h-full w-full object-cover" />
+      </div>
+      <div class="flex items-baseline justify-between gap-3 px-2 pt-3 pb-1">
+        <h3 id="photo-modal-title" class="font-display text-lg font-medium text-navy"></h3>
+        <span id="photo-modal-price" class="shrink-0 text-sm font-semibold text-navy tabular-nums"></span>
+      </div>
+    </div>
+  </div>
 
   <script src="./app.js" defer></script>
 </body>
