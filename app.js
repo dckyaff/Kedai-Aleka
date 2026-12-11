@@ -1,6 +1,6 @@
 /**
- * Kedai Aleka — Interactive Menu Board, Photo Modal, Scroll-Reveal & Logo Handoff
- * Crafted & Developed by M Dicky Affandi — https://dickyaffandi.my.id/
+ * Kedai Aleka | Interactive Menu Board, Photo Modal, Scroll-Reveal & Logo Handoff
+ * Crafted & Developed by M Dicky Affandi (https://dickyaffandi.my.id/)
  */
 
 const WA_BASE_URL = 'https://wa.me/628115523119';
@@ -10,13 +10,12 @@ const MENU_CATEGORIES = [
     id: 'kopi',
     label: 'Kopi',
     title: 'KOPI',
-    note: '*Untuk beans Americano menyesuaikan request (bisa sajian panas maupun dingin)',
+    note: '*Untuk biji kopi Americano menyesuaikan permintaan (tersedia sajian panas maupun dingin)',
     items: [
       {
         name: 'Americano',
         price: 'Rp10.000',
-        photo: './assets/menu/americano-ice.webp',
-        desc: 'Seduhan espresso murni dengan air dingin atau panas yang ringan dan bersih—cocok untuk teman fokus.',
+        desc: 'Seduhan espresso murni dengan air dingin atau panas yang ringan, cocok untuk teman fokus kerja.',
       },
       {
         name: 'Kopi Gula Aren',
@@ -27,21 +26,20 @@ const MENU_CATEGORIES = [
         name: 'Kopi Aleka',
         price: 'Rp15.000',
         badge: 'Andalan',
-        photo: './assets/menu/kopsuren-busesalt.webp',
-        desc: 'Espresso seimbang berpadu susu lembut dengan rasa manis yang pas, diracik sebagai teman setia dari pagi hingga malam.',
+        photo: 'https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=80',
+        desc: 'Perpaduan espresso seimbang dan susu lembut dengan rasa manis yang pas, cocok menemani aktivitas dari pagi hingga malam.',
       },
       {
         name: 'Avocado Kopi',
         price: 'Rp20.000',
-        photo: './assets/menu/varian-americano.webp',
         desc: 'Kopi susu dengan paduan rasa alpukat yang lembut dan gurih di tenggorokan.',
       },
       {
         name: 'Kopi Susu Gula Aren',
         price: 'Rp15.000',
         badge: 'Favorit',
-        photo: './assets/menu/kopi-susu-gula-aren.webp',
-        desc: 'Kopi susu andalan berpadu manis legit gula aren yang lembut dan tidak enek.',
+        photo: 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80',
+        desc: 'Espresso, susu segar, dan manis gula aren yang lembut serta tidak bikin enek.',
       },
       {
         name: 'Kopi Susu Pandan',
@@ -57,20 +55,24 @@ const MENU_CATEGORIES = [
         name: 'Butterscotch Sea Salt',
         price: 'Rp20.000',
         badge: 'Andalan',
-        photo: './assets/menu/butterscotch-sea-salt.webp',
-        desc: 'Manis hangat karamel butterscotch yang diselimuti krim sea salt gurih dan taburan crumble renyah.',
+        desc: 'Manis karamel butterscotch dingin yang berpadu dengan krim sea salt gurih dan taburan crumble renyah.',
       },
       {
         name: 'Orange Americano',
         price: 'Rp15.000',
-        photo: './assets/menu/varian-americano.webp',
-        desc: 'Kesegaran perasan jeruk bertemu espresso dingin yang ringan—segar diminum di terik siang.',
+        desc: 'Perasan jeruk segar bertemu espresso dingin yang ringan, pas diminum saat cuaca terik.',
       },
       {
         name: 'Lemon Americano',
         price: 'Rp15.000',
-        photo: './assets/menu/varian-americano.webp',
-        desc: 'Espresso dingin dengan sentuhan asam segar lemon untuk pemacu semangat sore hari.',
+        desc: 'Espresso dingin dengan sentuhan asam segar lemon untuk mengembalikan semangat di sore hari.',
+      },
+      {
+        name: 'Berry Americano',
+        price: 'Rp15.000',
+        badge: 'Baru',
+        photo: 'https://images.unsplash.com/photo-1789095904590-b0a1950ca5dc?auto=format&fit=crop&w=900&q=80',
+        desc: 'Seduhan espresso dengan sirup berry segar dan air dingin, rasa asam-manis buah yang ringan.',
       },
     ],
   },
@@ -88,16 +90,23 @@ const MENU_CATEGORIES = [
         name: 'Matcha',
         price: 'Rp20.000',
         badge: 'Favorit',
-        photo: './assets/menu/matcha.webp',
-        desc: 'Teh hijau matcha yang pekat dan earthy berpadu susu segar dingin yang lembut.',
+        photo: 'https://images.unsplash.com/photo-1751563721808-3b81940b88f7?auto=format&fit=crop&w=900&q=80',
+        desc: 'Teh hijau matcha yang pekat berpadu susu segar dingin yang lembut.',
       },
       { name: 'Matcha Sea Salt', price: 'Rp25.000' },
       { name: 'Milo Cream', price: 'Rp20.000' },
       {
         name: 'Chocolate',
         price: 'Rp25.000',
-        photo: './assets/menu/chocomilk.webp',
-        desc: 'Cokelat pekat dengan susu creamy dalam gelas dingin—manisnya menenangkan untuk segala suasana.',
+        photo: 'https://images.unsplash.com/photo-1634112957296-3f60457b21e6?auto=format&fit=crop&w=900&q=80',
+        desc: 'Cokelat pekat dengan susu dingin yang lembut, manisnya pas untuk menemani segala suasana.',
+      },
+      {
+        name: 'Blue Sky',
+        price: 'Rp20.000',
+        badge: 'Baru',
+        photo: 'https://images.unsplash.com/photo-1776956190797-00463b7918f1?auto=format&fit=crop&w=900&q=80',
+        desc: 'Minuman segar berwarna biru cerah dengan perpaduan rasa jeruk sitrus dan soda lembut yang menyegarkan.',
       },
     ],
   },
@@ -110,8 +119,8 @@ const MENU_CATEGORIES = [
         name: 'Red Velvet',
         price: 'Rp20.000',
         badge: 'Favorit',
-        photo: './assets/menu/red-velvet.webp',
-        desc: 'Susu segar berpadu saus red velvet kaya rasa dengan tampilan lapis merah-putih yang menggoda.',
+        photo: 'https://images.unsplash.com/photo-1744144497239-87dd0aa0a76c?auto=format&fit=crop&w=900&q=80',
+        desc: 'Susu segar dingin berpadu saus red velvet kaya rasa dengan manis lembut yang pas.',
       },
       { name: 'Butterscotch Milk', price: 'Rp20.000' },
       { name: 'Orange Milk', price: 'Rp20.000' },
@@ -120,8 +129,8 @@ const MENU_CATEGORIES = [
         name: 'Taro Milk',
         price: 'Rp20.000',
         badge: 'Favorit',
-        photo: './assets/menu/taro-milk.webp',
-        desc: 'Susu segar dingin yang creamy dengan aroma talas lembut—pilihan pas saat sedang ingin rehat dari kopi.',
+        photo: 'https://images.unsplash.com/photo-1680824131171-d4f39f51bf4b?auto=format&fit=crop&w=900&q=80',
+        desc: 'Susu dingin yang lembut dengan rasa talas manis, pilihan pas saat ingin rehat sejenak dari kopi.',
       },
     ],
   },
@@ -130,46 +139,33 @@ const MENU_CATEGORIES = [
     label: 'Makanan Ringan',
     title: 'MAKANAN RINGAN',
     items: [
+      { name: 'Martabak Mini (1 pcs)', price: 'Rp4.000' },
+      { name: 'Martabak Mini (1 porsi isi 5)', price: 'Rp20.000' },
       {
-        name: 'Martabak Mini (1 pcs)',
-        price: 'Rp4.000',
-        photo: './assets/menu/martabak-mini.webp',
-        desc: 'Martabak telur renyah ukuran pas genggaman, disajikan hangat dengan cabai rawit dan saus.',
-      },
-      {
-        name: 'Martabak Mini (1 porsi isi 5)',
-        price: 'Rp20.000',
-        badge: 'Favorit',
-        photo: './assets/menu/martabak-mini.webp',
-        desc: 'Lima potong martabak mini garing hangat dalam satu kotak—cukup untuk camilan bareng teman.',
-      },
-      { name: 'Roti Bakar', price: 'Rp15.000' },
-      {
-        name: 'Pisang Keju',
+        name: 'Roti Bakar',
         price: 'Rp15.000',
-        badge: 'Favorit',
-        photo: './assets/menu/pisang-keju.webp',
-        desc: 'Pisang goreng hangat dengan taburan keju parut melimpah dan sentuhan gula palem gurih-manis.',
+        photo: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80',
+        desc: 'Roti panggang renyah dengan olesan manis gurih, teman nikmat untuk secangkir kopi.',
       },
-      {
-        name: 'Tempe Mendoan',
-        price: 'Rp15.000',
-        photo: './assets/menu/tempe-mendoan-martabak-mini.webp',
-        desc: 'Tempe goreng tepung daun bawang yang renyah di pinggir dan lembut di dalam, lengkap dengan sambal kecap.',
-      },
+      { name: 'Pisang Keju', price: 'Rp15.000' },
+      { name: 'Tempe Mendoan', price: 'Rp15.000' },
       { name: 'Kentang', price: 'Rp15.000' },
       { name: 'Nugget', price: 'Rp15.000' },
       { name: 'Sosis', price: 'Rp15.000' },
+      { name: 'Otak Otak', price: 'Rp15.000' },
       {
-        name: 'Otak Otak',
+        name: 'Tahu Cabe Garam',
         price: 'Rp15.000',
-        photo: './assets/menu/otak2-mie-goreng.webp',
-        desc: 'Otak-otak goreng gurih yang kenyal hangat, pas sebagai teman ngobrol di sore hari.',
+        badge: 'Baru',
+        photo: 'https://images.unsplash.com/photo-1757445060102-5a2de67e1af9?auto=format&fit=crop&w=900&q=80',
+        desc: 'Potongan tahu goreng garing di luar dan lembut di dalam, ditumis dengan bawang putih, cabai iris, dan bumbu gurih.',
       },
       {
-        name: 'Mix Plater (kentang, nugget, sosis, otak-otak)',
+        name: 'Mix Platter (kentang, nugget, sosis, otak-otak)',
         price: 'Rp30.000',
         badge: 'Andalan',
+        photo: 'https://images.unsplash.com/photo-1627378378952-a736d8e12219?auto=format&fit=crop&w=900&q=80',
+        desc: 'Seporsi lengkap isi kentang goreng, nugget, sosis, dan otak-otak renyah. Cocok ditaruh di tengah meja untuk dibagi bareng teman.',
       },
     ],
   },
@@ -178,13 +174,19 @@ const MENU_CATEGORIES = [
     label: 'Makanan Berat',
     title: 'MAKANAN BERAT',
     items: [
-      { name: 'Ayam Geprek + Nasi', price: 'Rp15.000' },
+      {
+        name: 'Ayam Geprek + Nasi',
+        price: 'Rp15.000',
+        badge: 'Favorit',
+        photo: 'https://images.unsplash.com/photo-1791800935942-72ce26ebc0b2?auto=format&fit=crop&w=900&q=80',
+        desc: 'Ayam goreng renyah dengan sambal bawang pedas gurih dan nasi putih porsi pas untuk makan siang.',
+      },
       { name: 'Ayam Lalapan + Nasi', price: 'Rp20.000' },
       {
         name: 'Mie Goreng',
         price: 'Rp10.000',
-        photo: './assets/menu/otak2-mie-goreng.webp',
-        desc: 'Mie goreng rumahan berbumbu gurih-pedas yang mengenyangkan kapan saja saat lapar melanda.',
+        photo: 'https://images.unsplash.com/photo-1462618521524-07d259ab774a?auto=format&fit=crop&w=900&q=80',
+        desc: 'Mie goreng rumahan berbumbu gurih-pedas yang mengenyangkan kapan saja.',
       },
       { name: 'Mie Goreng + Telur', price: 'Rp15.000' },
     ],
@@ -194,12 +196,7 @@ const MENU_CATEGORIES = [
     label: 'Add-On',
     title: 'ADD-ON',
     items: [
-      {
-        name: 'Espresso',
-        price: 'Rp5.000',
-        photo: './assets/menu/hot-americano.webp',
-        desc: 'Tambahan satu shot espresso segar untuk mempertegas karakter rasa kopi pilihanmu.',
-      },
+      { name: 'Espresso', price: 'Rp5.000' },
       { name: 'Sugar', price: 'Rp5.000' },
       { name: 'Caramel syrup', price: 'Rp5.000' },
       { name: 'Crumble', price: 'Rp5.000' },
@@ -207,35 +204,35 @@ const MENU_CATEGORIES = [
   },
 ];
 
-// Showcase item spotlights (links Best Seller cards & Special items to the same interactive detail modal)
+// Showcase item spotlights (links Best Seller cards to the interactive detail modal)
 const SPOTLIGHT_ITEMS = {
   'kopi-aleka': {
     name: 'Kopi Aleka',
-    category: 'Kopi • Andalan',
+    category: 'Kopi | Andalan',
     price: 'Rp15.000',
-    photo: './assets/menu/kopsuren-busesalt.webp',
-    desc: 'Espresso seimbang berpadu susu lembut dengan rasa manis yang pas, diracik sebagai teman setia dari pagi hingga malam.',
+    photo: 'https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=80',
+    desc: 'Perpaduan espresso seimbang dan susu lembut dengan rasa manis yang pas, cocok menemani aktivitas dari pagi hingga malam.',
   },
   'butterscotch-sea-salt': {
     name: 'Butterscotch Sea Salt',
-    category: 'Kopi • Andalan',
+    category: 'Kopi | Andalan',
     price: 'Rp20.000',
-    photo: './assets/menu/butterscotch-sea-salt.webp',
-    desc: 'Manis hangat karamel butterscotch yang diselimuti krim sea salt gurih dan taburan crumble renyah di atasnya.',
+    photo: 'https://images.unsplash.com/photo-1662047102608-a6f2e492411f?auto=format&fit=crop&w=900&q=80',
+    desc: 'Manis karamel butterscotch dingin yang berpadu dengan krim sea salt gurih dan taburan crumble renyah di atasnya.',
   },
   'taro-milk': {
     name: 'Taro Milk',
-    category: 'Milk Series • Favorit',
+    category: 'Milk Series | Favorit',
     price: 'Rp20.000',
-    photo: './assets/menu/taro-milk.webp',
-    desc: 'Susu segar dingin yang creamy dengan aroma talas lembut—pilihan pas saat sedang ingin rehat dari kopi.',
+    photo: 'https://images.unsplash.com/photo-1680824131171-d4f39f51bf4b?auto=format&fit=crop&w=900&q=80',
+    desc: 'Susu dingin yang lembut dengan rasa talas manis. Pilihan segar saat sedang ingin rehat sejenak dari kopi.',
   },
   'mix-platter': {
     name: 'Mix Platter',
-    category: 'Makanan Ringan • Teman Berbagi',
+    category: 'Makanan Ringan | Teman Berbagi',
     price: 'Rp30.000',
-    photo: './assets/menu/otak2-mie-goreng.webp',
-    desc: 'Seporsi ramai isi kentang goreng, nugget, sosis, dan otak-otak hangat—paling pas ditaruh di tengah meja untuk dibagi bareng teman.',
+    photo: 'https://images.unsplash.com/photo-1627378378952-a736d8e12219?auto=format&fit=crop&w=900&q=80',
+    desc: 'Seporsi lengkap isi kentang goreng, nugget, sosis, dan otak-otak renyah. Cocok ditaruh di tengah meja untuk dibagi bareng teman.',
   },
 };
 
@@ -245,32 +242,16 @@ const SPECIAL_SHOWCASE_ITEMS = [
     category: 'Kopi Panas',
     price: 'Rp10.000',
     badge: 'Sajian Panas',
-    photo: './assets/menu/hot-americano.webp',
-    desc: 'Seduhan espresso hangat dengan pilihan beans sesuai request—teman tenang untuk pagi hari atau malam berangin.',
+    photo: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80',
+    desc: 'Seduhan espresso panas dengan pilihan biji kopi sesuai permintaan, teman tenang untuk pagi atau malam hari.',
   },
   {
     name: 'Kemasan Botol 1 Liter',
     category: 'Varian Keluarga',
-    price: 'Tanya via WA',
+    price: 'Tanya via WhatsApp',
     badge: 'Stok Rumah',
-    photo: './assets/menu/varian-1-liter.webp',
-    desc: 'Tersedia dalam botol 1 liter untuk dinikmati bersama keluarga di rumah atau teman sekantor. Hubungi kami untuk varian ready.',
-  },
-  {
-    name: 'Blue Sky',
-    category: 'Menu Spesial',
-    price: 'Tanya di Kasir',
-    badge: 'Segar',
-    photo: './assets/menu/blue-sky.webp',
-    desc: 'Minuman soda dingin berwarna biru jernih dengan sentuhan rasa segar untuk melepas dahaga di siang hari.',
-  },
-  {
-    name: 'Tahu Cabe Garam',
-    category: 'Camilan Spesial',
-    price: 'Tanya di Kasir',
-    badge: 'Gurih Pedas',
-    photo: './assets/menu/tahu-cabe-garam.webp',
-    desc: 'Potongan tahu goreng renyah berbalut bawang putih, daun bawang, dan irisan cabai gurih hangat.',
+    photo: 'https://images.unsplash.com/photo-1777464026595-2521bb394fab?auto=format&fit=crop&w=900&q=80',
+    desc: 'Tersedia dalam kemasan botol 1 liter untuk dinikmati bersama keluarga di rumah atau teman sekantor. Hubungi kami untuk pilihan varian yang tersedia.',
   },
 ];
 
@@ -344,7 +325,7 @@ function openPhotoModal(item) {
   if (!modal || !img || !title || !price || !item.photo) return;
 
   img.src = item.photo;
-  img.alt = `Foto ${item.name} — Kedai Aleka`;
+  img.alt = `Foto ${item.name} dari Kedai Aleka`;
   if (catEl) {
     catEl.textContent = item.category || 'Menu Kedai Aleka';
   }
@@ -352,7 +333,7 @@ function openPhotoModal(item) {
   price.textContent = item.price || '';
   if (desc) {
     desc.textContent =
-      item.desc || 'Disajikan segar langsung dari dapur Kedai Aleka Batu-Batu.';
+      item.desc || 'Disiapkan langsung di dapur Kedai Aleka Batu-Batu.';
   }
   if (waBtn) {
     waBtn.href = buildWhatsAppOrderUrl(item.name);
@@ -413,7 +394,7 @@ function createVisualMiniCard(item, categoryLabel) {
     'group flex flex-col overflow-hidden rounded-xl border border-navy/12 bg-ivory p-2 text-left transition-[transform,border-color] duration-200 ease-aleka hover:-translate-y-0.5 hover:border-caramel focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy';
 
   const mediaWrap = document.createElement('div');
-  mediaWrap.className = 'relative aspect-[4/5] w-full overflow-hidden rounded-lg bg-cream';
+  mediaWrap.className = 'relative aspect-[4/3] w-full overflow-hidden rounded-lg bg-cream';
 
   const img = document.createElement('img');
   img.src = item.photo;
@@ -427,12 +408,12 @@ function createVisualMiniCard(item, categoryLabel) {
     const badge = document.createElement('span');
     badge.textContent = item.badge;
     badge.className =
-      'absolute top-2 left-2 rounded bg-caramel px-2 py-0.5 text-[10px] font-semibold text-navy shadow-soft';
+      'absolute top-1.5 left-1.5 rounded bg-caramel px-2 py-0.5 text-[10px] font-semibold text-navy shadow-soft';
     mediaWrap.appendChild(badge);
   }
 
   const body = document.createElement('div');
-  body.className = 'flex flex-1 flex-col justify-between gap-1 px-0.5 pt-2.5 pb-0.5';
+  body.className = 'flex flex-1 flex-col justify-between gap-0.5 px-0.5 pt-2 pb-0.5';
 
   const nameEl = document.createElement('p');
   nameEl.className = 'text-xs font-semibold leading-snug text-navy line-clamp-2';
@@ -460,7 +441,7 @@ function createVisualMiniCard(item, categoryLabel) {
 
 function createMenuRow(item, categoryLabel) {
   const li = document.createElement('li');
-  li.className = 'flex items-baseline justify-between py-2.5 text-sm sm:text-[15px]';
+  li.className = 'flex items-baseline justify-between py-2 text-sm sm:text-[15px]';
 
   const leftWrap = document.createElement('span');
   leftWrap.className = 'min-w-0 pr-1 font-medium leading-snug text-navy';
@@ -469,7 +450,7 @@ function createMenuRow(item, categoryLabel) {
     const trigger = document.createElement('button');
     trigger.type = 'button';
     trigger.className =
-      'inline-flex items-center gap-1.5 text-left font-medium text-navy underline decoration-navy/25 underline-offset-4 transition-colors duration-150 hover:text-caramel-ink hover:decoration-caramel focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy rounded';
+      'inline-flex items-center gap-1.5 rounded text-left font-medium text-navy underline decoration-navy/25 underline-offset-4 transition-colors duration-150 hover:text-caramel-ink hover:decoration-caramel focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy';
     trigger.textContent = item.name;
     trigger.addEventListener('click', () => {
       openPhotoModal({
@@ -507,15 +488,15 @@ function renderMenuBoard(animateChange = false) {
     : MENU_CATEGORIES;
 
   board.className = isSingleView
-    ? 'mt-8 grid grid-cols-1 max-w-3xl items-start gap-6'
-    : 'mt-8 grid grid-cols-1 items-start gap-6 lg:grid-cols-2';
+    ? 'mt-8 max-w-3xl'
+    : 'mt-8 columns-1 gap-6 lg:columns-2';
 
   board.innerHTML = '';
 
   visibleCategories.forEach((category, idx) => {
     const card = document.createElement('section');
     card.className =
-      'flex flex-col rounded-2xl border border-navy/12 bg-paper p-6 shadow-card sm:p-7' +
+      'mb-6 break-inside-avoid flex flex-col rounded-2xl border border-navy/12 bg-paper p-5 shadow-card sm:p-6' +
       (animateChange ? ' board-fade-in' : '');
     if (animateChange) {
       card.style.animationDelay = `${idx * 45}ms`;
@@ -548,13 +529,14 @@ function renderMenuBoard(animateChange = false) {
     header.appendChild(count);
     card.appendChild(header);
 
-    // Separate visual photo mini-cards (unique photo items) from clean dotted-leader list
+    // Compact visual mini-cards grid (2-3 featured photo items per category)
     const photoItems = category.items.filter((item) => Boolean(item.photo));
     if (photoItems.length > 0) {
       const visualGrid = document.createElement('div');
-      visualGrid.className = isSingleView
-        ? 'mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3'
-        : 'mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-3';
+      visualGrid.className =
+        photoItems.length === 2
+          ? 'mt-4 grid grid-cols-2 gap-3'
+          : 'mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-3';
 
       photoItems.forEach((item) => {
         visualGrid.appendChild(createVisualMiniCard(item, category.label));
@@ -563,24 +545,22 @@ function renderMenuBoard(animateChange = false) {
     }
 
     // Classic dotted-leaders list showing complete category items & prices
-    const listHeading = document.createElement('p');
-    listHeading.className =
-      'mt-5 text-xs font-semibold text-navy-muted';
-    listHeading.textContent =
-      photoItems.length > 0 ? 'Daftar lengkap & harga' : 'Daftar menu';
+    if (photoItems.length > 0) {
+      const listHeading = document.createElement('p');
+      listHeading.className = 'mt-4 text-xs font-semibold text-navy-muted';
+      listHeading.textContent = 'Daftar lengkap & harga';
+      card.appendChild(listHeading);
+    }
 
     const list = document.createElement('ul');
     list.className =
-      (photoItems.length > 0 ? 'mt-2' : 'mt-3') +
+      (photoItems.length > 0 ? 'mt-1.5' : 'mt-3') +
       ' divide-y divide-navy/[0.06]';
 
     category.items.forEach((item) => {
       list.appendChild(createMenuRow(item, category.label));
     });
 
-    if (photoItems.length > 0) {
-      card.appendChild(listHeading);
-    }
     card.appendChild(list);
 
     if (category.note) {
@@ -605,10 +585,10 @@ function renderSpecialShowcase() {
     const btn = document.createElement('button');
     btn.type = 'button';
     btn.className =
-      'group flex flex-col overflow-hidden rounded-2xl border border-navy/12 bg-paper p-3 text-left shadow-card transition-[transform,border-color] duration-200 ease-aleka hover:-translate-y-1 hover:border-caramel focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy';
+      'group flex flex-col overflow-hidden rounded-2xl border border-navy/12 bg-paper p-3 text-left shadow-card transition-[transform,border-color] duration-200 ease-aleka hover:-translate-y-1 hover:border-caramel focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy sm:flex-row sm:items-center sm:gap-4';
 
     const media = document.createElement('div');
-    media.className = 'relative aspect-[4/5] w-full overflow-hidden rounded-xl bg-ivory';
+    media.className = 'relative aspect-[4/3] w-full shrink-0 overflow-hidden rounded-xl bg-ivory sm:w-44';
 
     const img = document.createElement('img');
     img.src = item.photo;
@@ -627,7 +607,7 @@ function renderSpecialShowcase() {
     }
 
     const body = document.createElement('div');
-    body.className = 'flex flex-1 flex-col justify-between px-1 pt-4 pb-1';
+    body.className = 'flex flex-1 flex-col justify-between px-1 pt-3 pb-1 sm:py-1';
 
     const top = document.createElement('div');
     const row = document.createElement('div');
@@ -776,5 +756,5 @@ document.addEventListener('DOMContentLoaded', () => {
     window.lucide.createIcons();
   }
 
-  console.info('Kedai Aleka — Crafted by M Dicky Affandi (https://dickyaffandi.my.id/)');
+  console.info('Kedai Aleka | Crafted by M Dicky Affandi (https://dickyaffandi.my.id/)');
 });
