@@ -1,24 +1,76 @@
 /**
- * Kedai Aleka — Interactive Menu Board & Mobile Navigation
+ * Kedai Aleka — Interactive Menu Board, Photo Modal, Scroll-Reveal & Logo Handoff
  */
+
+const WA_BASE_URL = 'https://wa.me/628115523119';
 
 const MENU_CATEGORIES = [
   {
     id: 'kopi',
     label: 'Kopi',
     title: 'KOPI',
-    note: '*Untuk beans Americano menyesuaikan request',
+    note: '*Untuk beans Americano menyesuaikan request (bisa sajian panas maupun dingin)',
     items: [
-      { name: 'Americano', price: 'Rp10.000', photo: './assets/menu/americano-ice.webp' },
-      { name: 'Kopi Gula Aren', price: 'Rp12.000' },
-      { name: 'Kopi Aleka', price: 'Rp15.000', badge: 'Andalan', photo: './assets/menu/kopsuren-busesalt.webp' },
-      { name: 'Avocado Kopi', price: 'Rp20.000', photo: './assets/menu/varian-americano.webp' },
-      { name: 'Kopi Susu Gula Aren', price: 'Rp15.000', badge: 'Favorit', photo: './assets/menu/kopi-susu-gula-aren.webp' },
-      { name: 'Kopi Susu Pandan', price: 'Rp15.000' },
-      { name: 'Butterscotch Latte', price: 'Rp15.000' },
-      { name: 'Butterscotch Sea Salt', price: 'Rp20.000', badge: 'Andalan', photo: './assets/menu/butterscotch-sea-salt.webp' },
-      { name: 'Orange Americano', price: 'Rp15.000', photo: './assets/menu/varian-americano.webp' },
-      { name: 'Lemon Americano', price: 'Rp15.000', photo: './assets/menu/varian-americano.webp' },
+      {
+        name: 'Americano',
+        price: 'Rp10.000',
+        photo: './assets/menu/americano-ice.webp',
+        desc: 'Seduhan espresso murni dengan air dingin atau panas yang ringan dan bersih—cocok untuk teman fokus.',
+      },
+      {
+        name: 'Kopi Gula Aren',
+        price: 'Rp12.000',
+        desc: 'Kopi hitam dengan manis alami gula aren tanpa tambahan susu.',
+      },
+      {
+        name: 'Kopi Aleka',
+        price: 'Rp15.000',
+        badge: 'Andalan',
+        photo: './assets/menu/kopsuren-busesalt.webp',
+        desc: 'Espresso seimbang berpadu susu lembut dengan rasa manis yang pas, diracik sebagai teman setia dari pagi hingga malam.',
+      },
+      {
+        name: 'Avocado Kopi',
+        price: 'Rp20.000',
+        photo: './assets/menu/varian-americano.webp',
+        desc: 'Kopi susu dengan paduan rasa alpukat yang lembut dan gurih di tenggorokan.',
+      },
+      {
+        name: 'Kopi Susu Gula Aren',
+        price: 'Rp15.000',
+        badge: 'Favorit',
+        photo: './assets/menu/kopi-susu-gula-aren.webp',
+        desc: 'Kopi susu andalan berpadu manis legit gula aren yang lembut dan tidak enek.',
+      },
+      {
+        name: 'Kopi Susu Pandan',
+        price: 'Rp15.000',
+        desc: 'Kopi susu dingin dengan aroma pandan wangi yang menenangkan.',
+      },
+      {
+        name: 'Butterscotch Latte',
+        price: 'Rp15.000',
+        desc: 'Perpaduan lembut espresso, susu segar, dan manis karamel butterscotch.',
+      },
+      {
+        name: 'Butterscotch Sea Salt',
+        price: 'Rp20.000',
+        badge: 'Andalan',
+        photo: './assets/menu/butterscotch-sea-salt.webp',
+        desc: 'Manis hangat karamel butterscotch yang diselimuti krim sea salt gurih dan taburan crumble renyah.',
+      },
+      {
+        name: 'Orange Americano',
+        price: 'Rp15.000',
+        photo: './assets/menu/varian-americano.webp',
+        desc: 'Kesegaran perasan jeruk bertemu espresso dingin yang ringan—segar diminum di terik siang.',
+      },
+      {
+        name: 'Lemon Americano',
+        price: 'Rp15.000',
+        photo: './assets/menu/varian-americano.webp',
+        desc: 'Espresso dingin dengan sentuhan asam segar lemon untuk pemacu semangat sore hari.',
+      },
     ],
   },
   {
@@ -31,10 +83,21 @@ const MENU_CATEGORIES = [
       { name: 'Lemon Tea', price: 'Rp10.000' },
       { name: 'Es Jeruk', price: 'Rp10.000' },
       { name: 'Es Lemon', price: 'Rp10.000' },
-      { name: 'Matcha', price: 'Rp20.000', photo: './assets/menu/matcha.webp' },
+      {
+        name: 'Matcha',
+        price: 'Rp20.000',
+        badge: 'Favorit',
+        photo: './assets/menu/matcha.webp',
+        desc: 'Teh hijau matcha yang pekat dan earthy berpadu susu segar dingin yang lembut.',
+      },
       { name: 'Matcha Sea Salt', price: 'Rp25.000' },
       { name: 'Milo Cream', price: 'Rp20.000' },
-      { name: 'Chocolate', price: 'Rp25.000', photo: './assets/menu/chocomilk.webp' },
+      {
+        name: 'Chocolate',
+        price: 'Rp25.000',
+        photo: './assets/menu/chocomilk.webp',
+        desc: 'Cokelat pekat dengan susu creamy dalam gelas dingin—manisnya menenangkan untuk segala suasana.',
+      },
     ],
   },
   {
@@ -42,11 +105,23 @@ const MENU_CATEGORIES = [
     label: 'Milk Series',
     title: 'MILK SERIES',
     items: [
-      { name: 'Red Velvet', price: 'Rp20.000', photo: './assets/menu/red-velvet.webp' },
+      {
+        name: 'Red Velvet',
+        price: 'Rp20.000',
+        badge: 'Favorit',
+        photo: './assets/menu/red-velvet.webp',
+        desc: 'Susu segar berpadu saus red velvet kaya rasa dengan tampilan lapis merah-putih yang menggoda.',
+      },
       { name: 'Butterscotch Milk', price: 'Rp20.000' },
       { name: 'Orange Milk', price: 'Rp20.000' },
       { name: 'Lemon Milk', price: 'Rp20.000' },
-      { name: 'Taro Milk', price: 'Rp20.000', badge: 'Favorit', photo: './assets/menu/taro-milk.webp' },
+      {
+        name: 'Taro Milk',
+        price: 'Rp20.000',
+        badge: 'Favorit',
+        photo: './assets/menu/taro-milk.webp',
+        desc: 'Susu segar dingin yang creamy dengan aroma talas lembut—pilihan pas saat sedang ingin rehat dari kopi.',
+      },
     ],
   },
   {
@@ -54,16 +129,47 @@ const MENU_CATEGORIES = [
     label: 'Makanan Ringan',
     title: 'MAKANAN RINGAN',
     items: [
-      { name: 'Martabak Mini (1 pcs)', price: 'Rp4.000', photo: './assets/menu/martabak-mini.webp' },
-      { name: 'Martabak Mini (1 porsi isi 5)', price: 'Rp20.000', photo: './assets/menu/martabak-mini.webp' },
+      {
+        name: 'Martabak Mini (1 pcs)',
+        price: 'Rp4.000',
+        photo: './assets/menu/martabak-mini.webp',
+        desc: 'Martabak telur renyah ukuran pas genggaman, disajikan hangat dengan cabai rawit dan saus.',
+      },
+      {
+        name: 'Martabak Mini (1 porsi isi 5)',
+        price: 'Rp20.000',
+        badge: 'Favorit',
+        photo: './assets/menu/martabak-mini.webp',
+        desc: 'Lima potong martabak mini garing hangat dalam satu kotak—cukup untuk camilan bareng teman.',
+      },
       { name: 'Roti Bakar', price: 'Rp15.000' },
-      { name: 'Pisang Keju', price: 'Rp15.000', photo: './assets/menu/pisang-keju.webp' },
-      { name: 'Tempe Mendoan', price: 'Rp15.000', photo: './assets/menu/tempe-mendoan-martabak-mini.webp' },
+      {
+        name: 'Pisang Keju',
+        price: 'Rp15.000',
+        badge: 'Favorit',
+        photo: './assets/menu/pisang-keju.webp',
+        desc: 'Pisang goreng hangat dengan taburan keju parut melimpah dan sentuhan gula palem gurih-manis.',
+      },
+      {
+        name: 'Tempe Mendoan',
+        price: 'Rp15.000',
+        photo: './assets/menu/tempe-mendoan-martabak-mini.webp',
+        desc: 'Tempe goreng tepung daun bawang yang renyah di pinggir dan lembut di dalam, lengkap dengan sambal kecap.',
+      },
       { name: 'Kentang', price: 'Rp15.000' },
       { name: 'Nugget', price: 'Rp15.000' },
       { name: 'Sosis', price: 'Rp15.000' },
-      { name: 'Otak Otak', price: 'Rp15.000', photo: './assets/menu/otak2-mie-goreng.webp' },
-      { name: 'Mix Plater (kentang, nugget, sosis, otak-otak)', price: 'Rp30.000', badge: 'Andalan' },
+      {
+        name: 'Otak Otak',
+        price: 'Rp15.000',
+        photo: './assets/menu/otak2-mie-goreng.webp',
+        desc: 'Otak-otak goreng gurih yang kenyal hangat, pas sebagai teman ngobrol di sore hari.',
+      },
+      {
+        name: 'Mix Plater (kentang, nugget, sosis, otak-otak)',
+        price: 'Rp30.000',
+        badge: 'Andalan',
+      },
     ],
   },
   {
@@ -73,7 +179,12 @@ const MENU_CATEGORIES = [
     items: [
       { name: 'Ayam Geprek + Nasi', price: 'Rp15.000' },
       { name: 'Ayam Lalapan + Nasi', price: 'Rp20.000' },
-      { name: 'Mie Goreng', price: 'Rp10.000', photo: './assets/menu/otak2-mie-goreng.webp' },
+      {
+        name: 'Mie Goreng',
+        price: 'Rp10.000',
+        photo: './assets/menu/otak2-mie-goreng.webp',
+        desc: 'Mie goreng rumahan berbumbu gurih-pedas yang mengenyangkan kapan saja saat lapar melanda.',
+      },
       { name: 'Mie Goreng + Telur', price: 'Rp15.000' },
     ],
   },
@@ -82,11 +193,83 @@ const MENU_CATEGORIES = [
     label: 'Add-On',
     title: 'ADD-ON',
     items: [
-      { name: 'Espresso', price: 'Rp5.000', photo: './assets/menu/hot-americano.webp' },
+      {
+        name: 'Espresso',
+        price: 'Rp5.000',
+        photo: './assets/menu/hot-americano.webp',
+        desc: 'Tambahan satu shot espresso segar untuk mempertegas karakter rasa kopi pilihanmu.',
+      },
       { name: 'Sugar', price: 'Rp5.000' },
       { name: 'Caramel syrup', price: 'Rp5.000' },
       { name: 'Crumble', price: 'Rp5.000' },
     ],
+  },
+];
+
+// Showcase item spotlights (links Best Seller cards & Special items to the same interactive detail modal)
+const SPOTLIGHT_ITEMS = {
+  'kopi-aleka': {
+    name: 'Kopi Aleka',
+    category: 'Kopi • Andalan',
+    price: 'Rp15.000',
+    photo: './assets/menu/kopsuren-busesalt.webp',
+    desc: 'Espresso seimbang berpadu susu lembut dengan rasa manis yang pas, diracik sebagai teman setia dari pagi hingga malam.',
+  },
+  'butterscotch-sea-salt': {
+    name: 'Butterscotch Sea Salt',
+    category: 'Kopi • Andalan',
+    price: 'Rp20.000',
+    photo: './assets/menu/butterscotch-sea-salt.webp',
+    desc: 'Manis hangat karamel butterscotch yang diselimuti krim sea salt gurih dan taburan crumble renyah di atasnya.',
+  },
+  'taro-milk': {
+    name: 'Taro Milk',
+    category: 'Milk Series • Favorit',
+    price: 'Rp20.000',
+    photo: './assets/menu/taro-milk.webp',
+    desc: 'Susu segar dingin yang creamy dengan aroma talas lembut—pilihan pas saat sedang ingin rehat dari kopi.',
+  },
+  'mix-platter': {
+    name: 'Mix Platter',
+    category: 'Makanan Ringan • Teman Berbagi',
+    price: 'Rp30.000',
+    photo: './assets/menu/otak2-mie-goreng.webp',
+    desc: 'Seporsi ramai isi kentang goreng, nugget, sosis, dan otak-otak hangat—paling pas ditaruh di tengah meja untuk dibagi bareng teman.',
+  },
+};
+
+const SPECIAL_SHOWCASE_ITEMS = [
+  {
+    name: 'Hot Americano',
+    category: 'Kopi Panas',
+    price: 'Rp10.000',
+    badge: 'Sajian Panas',
+    photo: './assets/menu/hot-americano.webp',
+    desc: 'Seduhan espresso hangat dengan pilihan beans sesuai request—teman tenang untuk pagi hari atau malam berangin.',
+  },
+  {
+    name: 'Kemasan Botol 1 Liter',
+    category: 'Varian Keluarga',
+    price: 'Tanya via WA',
+    badge: 'Stok Rumah',
+    photo: './assets/menu/varian-1-liter.webp',
+    desc: 'Tersedia dalam botol 1 liter untuk dinikmati bersama keluarga di rumah atau teman sekantor. Hubungi kami untuk varian ready.',
+  },
+  {
+    name: 'Blue Sky',
+    category: 'Menu Spesial',
+    price: 'Tanya di Kasir',
+    badge: 'Segar',
+    photo: './assets/menu/blue-sky.webp',
+    desc: 'Minuman soda dingin berwarna biru jernih dengan sentuhan rasa segar untuk melepas dahaga di siang hari.',
+  },
+  {
+    name: 'Tahu Cabe Garam',
+    category: 'Camilan Spesial',
+    price: 'Tanya di Kasir',
+    badge: 'Gurih Pedas',
+    photo: './assets/menu/tahu-cabe-garam.webp',
+    desc: 'Potongan tahu goreng renyah berbalut bawang putih, daun bawang, dan irisan cabai gurih hangat.',
   },
 ];
 
@@ -100,6 +283,11 @@ const FILTER_TABS = [
 ];
 
 let activeCategoryId = 'semua';
+
+function buildWhatsAppOrderUrl(itemName) {
+  const text = `Halo Kedai Aleka, saya ingin pesan ${itemName}. Apakah tersedia hari ini?`;
+  return `${WA_BASE_URL}?text=${encodeURIComponent(text)}`;
+}
 
 function renderTabs() {
   const tabsContainer = document.getElementById('menu-tabs');
@@ -116,7 +304,7 @@ function renderTabs() {
     button.dataset.category = tab.id;
 
     button.className = isActive
-      ? 'inline-flex min-h-[40px] items-center gap-2 rounded-lg bg-navy px-4 py-2 text-sm font-medium text-ivory transition-colors duration-150 ease-aleka focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2 focus-visible:ring-offset-cream'
+      ? 'inline-flex min-h-[40px] items-center gap-2 rounded-lg bg-navy px-4 py-2 text-sm font-medium text-ivory shadow-soft transition-colors duration-150 ease-aleka focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2 focus-visible:ring-offset-cream'
       : 'inline-flex min-h-[40px] items-center gap-2 rounded-lg border border-navy/15 bg-paper px-4 py-2 text-sm font-medium text-navy-soft transition-colors duration-150 ease-aleka hover:border-caramel hover:text-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2 focus-visible:ring-offset-cream';
 
     const labelSpan = document.createElement('span');
@@ -127,7 +315,7 @@ function renderTabs() {
       const countSpan = document.createElement('span');
       countSpan.textContent = String(tab.count);
       countSpan.className = isActive
-        ? 'text-xs tabular-nums text-cream/75'
+        ? 'text-xs tabular-nums text-cream/80'
         : 'text-xs tabular-nums text-navy-muted';
       button.appendChild(countSpan);
     }
@@ -136,7 +324,7 @@ function renderTabs() {
       if (activeCategoryId === tab.id) return;
       activeCategoryId = tab.id;
       renderTabs();
-      renderMenuBoard();
+      renderMenuBoard(true);
     });
 
     tabsContainer.appendChild(button);
@@ -145,15 +333,35 @@ function renderTabs() {
 
 function openPhotoModal(item) {
   const modal = document.getElementById('photo-modal');
+  const panel = document.getElementById('photo-modal-panel');
   const img = document.getElementById('photo-modal-img');
+  const catEl = document.getElementById('photo-modal-category');
   const title = document.getElementById('photo-modal-title');
   const price = document.getElementById('photo-modal-price');
+  const desc = document.getElementById('photo-modal-desc');
+  const waBtn = document.getElementById('photo-modal-wa');
   if (!modal || !img || !title || !price || !item.photo) return;
 
   img.src = item.photo;
   img.alt = `Foto ${item.name} — Kedai Aleka`;
+  if (catEl) {
+    catEl.textContent = item.category || 'Menu Kedai Aleka';
+  }
   title.textContent = item.name;
-  price.textContent = item.price;
+  price.textContent = item.price || '';
+  if (desc) {
+    desc.textContent =
+      item.desc || 'Disajikan segar langsung dari dapur Kedai Aleka Batu-Batu.';
+  }
+  if (waBtn) {
+    waBtn.href = buildWhatsAppOrderUrl(item.name);
+  }
+
+  if (panel) {
+    panel.classList.remove('modal-panel-enter');
+    void panel.offsetWidth;
+    panel.classList.add('modal-panel-enter');
+  }
 
   modal.classList.remove('hidden');
   modal.classList.add('flex');
@@ -184,38 +392,94 @@ function initPhotoModal() {
       closePhotoModal();
     }
   });
+
+  // Wire Best Seller spotlight cards in #menu-andalan
+  document.querySelectorAll('[data-spotlight-item]').forEach((cardBtn) => {
+    cardBtn.addEventListener('click', () => {
+      const key = cardBtn.getAttribute('data-spotlight-item');
+      if (key && SPOTLIGHT_ITEMS[key]) {
+        openPhotoModal(SPOTLIGHT_ITEMS[key]);
+      }
+    });
+  });
 }
 
-function createMenuRow(item) {
-  const li = document.createElement('li');
-  li.className = 'flex items-center justify-between py-2.5 text-sm sm:text-[15px]';
+function createVisualMiniCard(item, categoryLabel) {
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.setAttribute('aria-label', `Lihat detail ${item.name}`);
+  btn.className =
+    'group flex flex-col overflow-hidden rounded-xl border border-navy/12 bg-ivory p-2 text-left transition-[transform,border-color] duration-200 ease-aleka hover:-translate-y-0.5 hover:border-caramel focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy';
 
-  const leftWrap = document.createElement('div');
-  leftWrap.className = 'flex min-w-0 items-center gap-3 pr-2';
+  const mediaWrap = document.createElement('div');
+  mediaWrap.className = 'relative aspect-[4/5] w-full overflow-hidden rounded-lg bg-cream';
 
-  if (item.photo) {
-    const thumbBtn = document.createElement('button');
-    thumbBtn.type = 'button';
-    thumbBtn.setAttribute('aria-label', `Lihat foto ${item.name}`);
-    thumbBtn.className =
-      'group relative h-11 w-11 shrink-0 overflow-hidden rounded-xl border border-navy/15 bg-ivory focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy focus-visible:ring-offset-2 focus-visible:ring-offset-paper';
+  const img = document.createElement('img');
+  img.src = item.photo;
+  img.alt = item.name;
+  img.loading = 'lazy';
+  img.className =
+    'h-full w-full object-cover transition-transform duration-300 ease-aleka group-hover:scale-105';
+  mediaWrap.appendChild(img);
 
-    const thumbImg = document.createElement('img');
-    thumbImg.src = item.photo;
-    thumbImg.alt = item.name;
-    thumbImg.loading = 'lazy';
-    thumbImg.className =
-      'aspect-square h-full w-full object-cover transition-transform duration-150 ease-aleka group-hover:scale-105';
-
-    thumbBtn.appendChild(thumbImg);
-    thumbBtn.addEventListener('click', () => openPhotoModal(item));
-    leftWrap.appendChild(thumbBtn);
+  if (item.badge) {
+    const badge = document.createElement('span');
+    badge.textContent = item.badge;
+    badge.className =
+      'absolute top-2 left-2 rounded bg-caramel px-2 py-0.5 text-[10px] font-semibold text-navy shadow-soft';
+    mediaWrap.appendChild(badge);
   }
 
-  const nameSpan = document.createElement('span');
-  nameSpan.className = 'min-w-0 font-medium leading-snug text-navy';
-  nameSpan.textContent = item.name;
-  leftWrap.appendChild(nameSpan);
+  const body = document.createElement('div');
+  body.className = 'flex flex-1 flex-col justify-between gap-1 px-0.5 pt-2.5 pb-0.5';
+
+  const nameEl = document.createElement('p');
+  nameEl.className = 'text-xs font-semibold leading-snug text-navy line-clamp-2';
+  nameEl.textContent = item.name;
+
+  const priceEl = document.createElement('p');
+  priceEl.className = 'text-xs font-semibold text-caramel-ink tabular-nums';
+  priceEl.textContent = item.price;
+
+  body.appendChild(nameEl);
+  body.appendChild(priceEl);
+
+  btn.appendChild(mediaWrap);
+  btn.appendChild(body);
+
+  btn.addEventListener('click', () => {
+    openPhotoModal({
+      ...item,
+      category: categoryLabel,
+    });
+  });
+
+  return btn;
+}
+
+function createMenuRow(item, categoryLabel) {
+  const li = document.createElement('li');
+  li.className = 'flex items-baseline justify-between py-2.5 text-sm sm:text-[15px]';
+
+  const leftWrap = document.createElement('span');
+  leftWrap.className = 'min-w-0 pr-1 font-medium leading-snug text-navy';
+
+  if (item.photo) {
+    const trigger = document.createElement('button');
+    trigger.type = 'button';
+    trigger.className =
+      'inline-flex items-center gap-1.5 text-left font-medium text-navy underline decoration-navy/25 underline-offset-4 transition-colors duration-150 hover:text-caramel-ink hover:decoration-caramel focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy rounded';
+    trigger.textContent = item.name;
+    trigger.addEventListener('click', () => {
+      openPhotoModal({
+        ...item,
+        category: categoryLabel,
+      });
+    });
+    leftWrap.appendChild(trigger);
+  } else {
+    leftWrap.textContent = item.name;
+  }
 
   const leader = document.createElement('span');
   leader.className = 'menu-leader';
@@ -232,7 +496,7 @@ function createMenuRow(item) {
   return li;
 }
 
-function renderMenuBoard() {
+function renderMenuBoard(animateChange = false) {
   const board = document.getElementById('menu-board');
   if (!board) return;
 
@@ -247,10 +511,14 @@ function renderMenuBoard() {
 
   board.innerHTML = '';
 
-  visibleCategories.forEach((category) => {
+  visibleCategories.forEach((category, idx) => {
     const card = document.createElement('section');
     card.className =
-      'flex flex-col rounded-2xl border border-navy/12 bg-paper p-6 shadow-card sm:p-7';
+      'flex flex-col rounded-2xl border border-navy/12 bg-paper p-6 shadow-card sm:p-7' +
+      (animateChange ? ' board-fade-in' : '');
+    if (animateChange) {
+      card.style.animationDelay = `${idx * 45}ms`;
+    }
     card.setAttribute('aria-label', `Kategori ${category.label}`);
 
     const header = document.createElement('div');
@@ -277,26 +545,143 @@ function renderMenuBoard() {
 
     header.appendChild(titleWrap);
     header.appendChild(count);
+    card.appendChild(header);
+
+    // Separate visual photo mini-cards (unique photo items) from clean dotted-leader list
+    const photoItems = category.items.filter((item) => Boolean(item.photo));
+    if (photoItems.length > 0) {
+      const visualGrid = document.createElement('div');
+      visualGrid.className = isSingleView
+        ? 'mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3'
+        : 'mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-3';
+
+      photoItems.forEach((item) => {
+        visualGrid.appendChild(createVisualMiniCard(item, category.label));
+      });
+      card.appendChild(visualGrid);
+    }
+
+    // Classic dotted-leaders list showing complete category items & prices
+    const listHeading = document.createElement('p');
+    listHeading.className =
+      'mt-5 text-xs font-semibold text-navy-muted';
+    listHeading.textContent =
+      photoItems.length > 0 ? 'Daftar lengkap & harga' : 'Daftar menu';
 
     const list = document.createElement('ul');
-    list.className = 'mt-3 divide-y divide-navy/[0.06]';
+    list.className =
+      (photoItems.length > 0 ? 'mt-2' : 'mt-3') +
+      ' divide-y divide-navy/[0.06]';
 
     category.items.forEach((item) => {
-      list.appendChild(createMenuRow(item));
+      list.appendChild(createMenuRow(item, category.label));
     });
 
-    card.appendChild(header);
+    if (photoItems.length > 0) {
+      card.appendChild(listHeading);
+    }
     card.appendChild(list);
 
     if (category.note) {
       const note = document.createElement('p');
-      note.className = 'mt-4 rounded-lg bg-ivory px-3 py-2 text-xs text-navy-soft border border-navy/10';
+      note.className =
+        'mt-4 rounded-lg border border-navy/10 bg-ivory px-3 py-2 text-xs text-navy-soft';
       note.textContent = category.note;
       card.appendChild(note);
     }
 
     board.appendChild(card);
   });
+}
+
+function renderSpecialShowcase() {
+  const grid = document.getElementById('special-menu-grid');
+  if (!grid) return;
+
+  grid.innerHTML = '';
+
+  SPECIAL_SHOWCASE_ITEMS.forEach((item) => {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className =
+      'group flex flex-col overflow-hidden rounded-2xl border border-navy/12 bg-paper p-3 text-left shadow-card transition-[transform,border-color] duration-200 ease-aleka hover:-translate-y-1 hover:border-caramel focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-navy';
+
+    const media = document.createElement('div');
+    media.className = 'relative aspect-[4/5] w-full overflow-hidden rounded-xl bg-ivory';
+
+    const img = document.createElement('img');
+    img.src = item.photo;
+    img.alt = item.name;
+    img.loading = 'lazy';
+    img.className =
+      'h-full w-full object-cover transition-transform duration-300 ease-aleka group-hover:scale-[1.04]';
+    media.appendChild(img);
+
+    if (item.badge) {
+      const badge = document.createElement('span');
+      badge.textContent = item.badge;
+      badge.className =
+        'absolute top-2.5 left-2.5 rounded-md bg-navy px-2.5 py-1 text-xs font-medium text-ivory';
+      media.appendChild(badge);
+    }
+
+    const body = document.createElement('div');
+    body.className = 'flex flex-1 flex-col justify-between px-1 pt-4 pb-1';
+
+    const top = document.createElement('div');
+    const row = document.createElement('div');
+    row.className = 'flex items-baseline justify-between gap-2';
+
+    const title = document.createElement('h4');
+    title.className = 'font-display text-lg font-medium text-navy';
+    title.textContent = item.name;
+
+    const price = document.createElement('span');
+    price.className = 'shrink-0 text-xs font-semibold text-caramel-ink tabular-nums';
+    price.textContent = item.price;
+
+    row.appendChild(title);
+    row.appendChild(price);
+
+    const desc = document.createElement('p');
+    desc.className = 'mt-1.5 text-sm leading-6 text-navy-soft';
+    desc.textContent = item.desc;
+
+    top.appendChild(row);
+    top.appendChild(desc);
+    body.appendChild(top);
+
+    btn.appendChild(media);
+    btn.appendChild(body);
+    btn.addEventListener('click', () => openPhotoModal(item));
+
+    grid.appendChild(btn);
+  });
+}
+
+function initScrollReveal() {
+  const items = document.querySelectorAll('.reveal-item');
+  if (items.length === 0) return;
+
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (prefersReducedMotion || typeof IntersectionObserver === 'undefined') {
+    items.forEach((el) => el.classList.add('is-visible'));
+    return;
+  }
+
+  const observer = new IntersectionObserver(
+    (entries, obs) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          obs.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12, rootMargin: '0px 0px -32px 0px' }
+  );
+
+  items.forEach((el) => observer.observe(el));
 }
 
 function initMobileMenu() {
@@ -340,7 +725,6 @@ function initHeroLogoScrollHandoff() {
     const y = Math.max(0, window.scrollY || window.pageYOffset || 0);
     const progress = Math.min(1, y / SCROLL_RANGE);
 
-    // Centerpiece scroll-out: opacity 1 -> 0, scale 1 -> 0.82, translateY 0 -> -28px
     const heroOpacity = 1 - progress;
     if (prefersReducedMotion) {
       heroLogo.style.opacity = String(heroOpacity);
@@ -353,7 +737,6 @@ function initHeroLogoScrollHandoff() {
     }
     heroLogo.style.pointerEvents = progress >= 0.9 ? 'none' : 'auto';
 
-    // Sticky Navbar brand handoff: dimmed/hidden at top, smoothly appears as centerpiece fades
     const navProgress = Math.min(1, Math.max(0, (progress - 0.15) / 0.85));
     navBrand.style.opacity = navProgress.toFixed(3);
     if (!prefersReducedMotion) {
@@ -381,9 +764,11 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   renderTabs();
-  renderMenuBoard();
+  renderMenuBoard(false);
+  renderSpecialShowcase();
   initMobileMenu();
   initPhotoModal();
+  initScrollReveal();
   initHeroLogoScrollHandoff();
 
   if (window.lucide && typeof window.lucide.createIcons === 'function') {
